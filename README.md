@@ -11,7 +11,7 @@ I use Python and predictive modeling to solve real-world industrial and business
 
 🔭 **Featured projects**
 
-- [![AI-Classroom-Monitoring](https://img.shields.io/badge/AI_Classroom_Monitoring-181717?style=flat&logo=github&logoColor=white)](https://github.com/fatemahshaker7-sudo/Projects/tree/main/AI-Classroom-Monitoring) [![Streamlit App](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)](https://class-mind2.streamlit.app/) : 📸 Computer vision app to take track student's attendance, attention and emotion in the class.
+- [![AI-Classroom-Monitoring](https://img.shields.io/badge/AI_Classroom_Monitoring-181717?style=flat&logo=github&logoColor=white)](https://github.com/fatemahshaker7-sudo/Projects/tree/main/AI-Classroom-Monitoring) [![Streamlit App](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)](https://class-mind2.streamlit.app/) : 📸 Computer vision app to track student's attendance, attention and emotion in the class.
 
 - [![Bahraini-Food-Object-Detection](https://img.shields.io/badge/Bahraini__Food__Object__Detection-181717?style=flat&logo=github&logoColor=white)](https://github.com/fatemahshaker7-sudo/Bahraini_Food_Object_Detection) [![Streamlit App](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)](https://bahrainifoodobjectdetector.streamlit.app/) : 🍳 a Bahraini computer vision app that detects Bahraini food with 92% precision.
 
